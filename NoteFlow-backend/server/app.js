@@ -5,7 +5,7 @@ const app = express();
 
 app.use(
   cors({
-    origin: "https://note-flow-liart.vercel.app/",
+    origin: "https://note-flow-liart.vercel.app",
     credentials: true,
   })
 );
@@ -23,5 +23,6 @@ import noteRouter from "./routes/notes.routes.js";
 app.use("/api/v1/users", userRouter);
 app.use("/api/v1/notes", noteRouter);
 export { app };
+
 
 
